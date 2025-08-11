@@ -1,0 +1,4 @@
+﻿  main.cpp
+D:\c\远程监控\main.cpp(14,17): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+D:\c\远程监控\main.cpp(15,17): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+  远程监控.vcxproj -> D:\c\远程监控\Debug\远程监控.exe
